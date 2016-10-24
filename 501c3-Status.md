@@ -1,3 +1,8 @@
+### Federal Resources
+* [IRS: Life Cycle of a Public Charity](https://www.irs.gov/charities-non-profits/charitable-organizations/life-cycle-of-a-public-charity)
+
+### Instructions
+* [Nonprofit Form 1023](http://form1023.org)
 
 ### State of Michigan Resources
 * [Corporations Division, Dept of Licensing & Regulatory](http://www.michigan.gov/lara/0,4601,7-154-61343_35413---,00.html)
@@ -7,12 +12,6 @@
  * [510C RESTATED ARTICLES OF INCORPORATION](http://www.michigan.gov/documents/lara/510c_08-15_527697_7.pdf)
 * Michigan Nonprofit Association
  * [Steps to start a Michigan nonprofit](https://www.kpl.gov/uploadedFiles/One_Place/MNA-Starting-a-Nonprofit(1).pdf)
-
-### Federal Resources
-* [IRS: Life Cycle of a Public Charity](https://www.irs.gov/charities-non-profits/charitable-organizations/life-cycle-of-a-public-charity)
-
-### Instructions
-* [Nonprofit Form 1023](http://form1023.org)
 
 ### Examples
 * Articles of Incorporation
