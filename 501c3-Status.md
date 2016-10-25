@@ -12,7 +12,7 @@
  * [269 MICHIGAN NONPROFIT CORPORATION FILING INFORMATION](http://www.michigan.gov/documents/lara/BCS_CD_269_08-15_527658_7.pdf)
  * [502 ARTICLES OF INCORPORATION](http://www.michigan.gov/documents/lara/502_08-15_527692_7.pdf)
  * [510C RESTATED ARTICLES OF INCORPORATION](http://www.michigan.gov/documents/lara/510c_08-15_527697_7.pdf)
-* Michigan Nonprofit Association
+* [Michigan Nonprofit Association](https://www.mnaonline.org)
  * [Steps to start a Michigan nonprofit](https://www.kpl.gov/uploadedFiles/One_Place/MNA-Starting-a-Nonprofit(1).pdf)
 
 ### Examples
