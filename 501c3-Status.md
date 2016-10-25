@@ -21,3 +21,5 @@
  * [Nonprofit Form 1023](http://form1023.org/how-to-draft-articles-of-incorporation)
  * [Michigan Incorporation instructions](http://www.michigan.gov/documents/lara/502_08-15_527692_7.pdf)
  * [Digital Media Law Project](http://www.dmlp.org/legal-guide/articles-incorporation-nonprofits) (Valuable, but has not been updated since 2014)
+ * [Michigan Public Health Institute](https://www.mphi.org/wp-content/uploads/2013/11/MPHI_Articles_of_Incorporation.pdf)
+ * [Ann Arbor Housing Development Corporation](http://www.a2gov.org/departments/Housing/SiteAssets/Pages/AnnArborHousingDevelopment/Restated%20Articles%20of%20Incorporation%20AAHDC%20executed.pdf)
