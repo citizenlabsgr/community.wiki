@@ -3,7 +3,7 @@
 
 ### Instructions
 * [Nonprofit Form 1023](http://form1023.org)
-* [Digital Media Law Project](http://www.dmlp.org/legal-guide/nonprofit-organization)
+* [Digital Media Law Project](http://www.dmlp.org/legal-guide/nonprofit-organization) (Valuable, but has not been updated since 2014)
 * [Grantspace: Michigan](http://grantspace.org/tools/nonprofit-startup-resources-by-state/michigan)
 
 ### State of Michigan Resources
@@ -20,4 +20,4 @@
  * [IRS](https://www.irs.gov/charities-non-profits/charitable-organizations/life-cycle-of-a-public-charity-sample-organizing-documents-draft-a-charter)
  * [Nonprofit Form 1023](http://form1023.org/how-to-draft-articles-of-incorporation)
  * [Michigan Incorporation instructions](http://www.michigan.gov/documents/lara/502_08-15_527692_7.pdf)
- * [Digital Media Law Project](http://www.dmlp.org/legal-guide/articles-incorporation-nonprofits)
+ * [Digital Media Law Project](http://www.dmlp.org/legal-guide/articles-incorporation-nonprofits) (Valuable, but has not been updated since 2014)
