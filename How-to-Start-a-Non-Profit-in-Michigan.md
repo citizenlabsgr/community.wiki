@@ -70,9 +70,7 @@ Hold the first meeting of the board of directors. At this meeting, the nonprofit
 ## 5. Get a Federal Employer Identification Number (EIN)
 Your nonprofit must obtain an EIN regardless of whether it will hire employees.
 
-- **Submit to:**
-Internal Revenue Service
-http://www.irs.gov/
+**Submit to:** Internal Revenue Service http://www.irs.gov/
 - **Form:**  [IRS Form SS-4](https://www.irs.gov/pub/irs-pdf/fss4.pdf)
 - **Guidance:**  [IRS Pub 1635: Understanding Your EIN](https://www.irs.gov/pub/irs-pdf/p1635.pdf)
 
@@ -102,7 +100,7 @@ Save money by obtaining federal income tax exemption. This is most difficult and
 Internal Revenue Service
 http://www.irs.gov/
 
-- **Form:**  [IRS Form 1023](https://www.irs.gov/pub/irs-pdf/f1023.pdf)
+- **Form:** [IRS Form 1023](https://www.irs.gov/pub/irs-pdf/f1023.pdf)
 - **Instructions:**  [IRS Instructions for Form 1023](https://www.irs.gov/pub/irs-pdf/i1023.pdf)
 - **Guidance:**  [IRS Pub 557:](https://www.irs.gov/pub/irs-pdf/p557.pdf) Tax-Exempt Status for Your Organization
 - **Filing Method:**  Mail
@@ -125,9 +123,7 @@ http://michigan.gov/taxes
 Before soliciting any funds or hiring solicitors, you must complete your charitable organization registration in each state where you will raise funds.
 
 To file only in Michigan:
-- **Submit to:** State of Michigan Attorney General
-- http://www.michigan.gov/ag
-
+- **Submit to:** State of Michigan Attorney General http://www.michigan.gov/ag
 - **Form:**  [Initial Solicitation Registration Form](http://www.michigan.gov/documents/ag/Fillable_Initial_App_2-9-09_266590_7.pdf)
 - **Filing Method:**  Mail or online
 - **Fee:**  $0
