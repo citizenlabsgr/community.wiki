@@ -1,6 +1,6 @@
 If you’re looking to start a Michigan nonprofit organization, you’re in the right place. This guide will help you file formation documents, obtain tax identification numbers, and register for fundraising.
 
- Paperwork:
+**Paperwork:**
 - Form CSCL/CD-502: Articles of Incorporation for use by Domestic Nonprofit Corporations or Form CSCL/CD-503: Articles of Incorporation for use by Ecclesiastical Corporations
 - Bylaws
 - IRS Form SS-4: Apply for EIN
@@ -11,11 +11,11 @@ If you’re looking to start a Michigan nonprofit organization, you’re in the 
 - URS Charitable Registration, if applicable
 - Michigan Initial Solicitation Registration Form
 
- Cost:
+**Cost:**
 - Incorporation: $20 + optional $50-1,000 expedite service
 - 501(c): $400 or $850 IRS fee
 
- Time:
+**Time:**
 - Incorporation: ~5-7 business days with returned documents in ~4 weeks. ~24 hours for $50. Same day for $100. 2 hours for $500. 1 hour for $1,000.
 - 501(c): ~3-6 months
 
