@@ -1,5 +1,3 @@
-### How to Start a Non-Profit Organization in Michigan
-
 If you’re looking to start a Michigan nonprofit organization, you’re in the right place. This guide will help you file formation documents, obtain tax identification numbers, and register for fundraising.
 
  Paperwork:
