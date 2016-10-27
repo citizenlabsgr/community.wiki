@@ -16,6 +16,7 @@
  * [Steps to start a Michigan nonprofit](https://www.kpl.gov/uploadedFiles/One_Place/MNA-Starting-a-Nonprofit(1).pdf)
 * [MSU Libraries: Starting a Non-Profit Organization : A Resource List](http://staff.lib.msu.edu/harris23/grants/znpbib.htm)
 
+
 ### Examples
 * Articles of Incorporation
  * [IRS](https://www.irs.gov/charities-non-profits/charitable-organizations/life-cycle-of-a-public-charity-sample-organizing-documents-draft-a-charter)
@@ -24,3 +25,12 @@
  * [Digital Media Law Project](http://www.dmlp.org/legal-guide/articles-incorporation-nonprofits) (Valuable, but has not been updated since 2014)
  * [Michigan Public Health Institute](https://www.mphi.org/wp-content/uploads/2013/11/MPHI_Articles_of_Incorporation.pdf)
  * [Ann Arbor Housing Development Corporation](http://www.a2gov.org/departments/Housing/SiteAssets/Pages/AnnArborHousingDevelopment/Restated%20Articles%20of%20Incorporation%20AAHDC%20executed.pdf)
+ * [Great Lakes Acoustic Music Association](http://greatlakesacoustic.org/articles-of-incorporation/)
+ * [Michigan Magnet Fund](http://www.aabds.com/MMF/Articles%20of%20Incorporation.pdf)
+ * [Michigan Electric Cooperative Association](http://www.meca.coop/wp-content/uploads/2015/04/Articles-of-Incorporation.pdf)
+ * [Trout Unlimited](http://www.tu.org/sites/default/files/ATU_Bylaws_9310256_18.pdf)
+ * [H-Net](https://www.h-net.org/about/articles08.pdf)
+ * [Michigan Public Health Institute](https://www.mphi.org/wp-content/uploads/2013/11/MPHI_Articles_of_Incorporation.pdf)
+ * [Parallel 45 Vines and Wines](http://www.p45michigan.com/about-us/articles-of-incorporation/)
+ * [Michigan Health and Hospital Association](http://www.mha.org/documents/restated_art_inc070115.pdf)
+ * [GreenTree Cooperative](http://greentree.coop/wp-content/uploads/2015/09/RESTATED-ARTICLES-OF-INCORPORATION-1.pdf)
