@@ -95,7 +95,7 @@ Fee:  $0
 **Notes:**  Mail your application at least six weeks but not more than six months, before you intend to start your business to allow your registration to be processed. The treasury will forward your application to Unemployment Insurance Agency (UIA).
 
 ## 7. Apply for 501(c)
-Save money by obtaining federal income tax exemption. This is most difficult and costly step of setting up a nonprofit.
+This is most difficult and costly step of setting up a nonprofit.
 - **Submit to:**
 Internal Revenue Service
 http://www.irs.gov/
