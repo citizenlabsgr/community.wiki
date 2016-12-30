@@ -74,7 +74,7 @@ Your nonprofit must obtain an EIN regardless of whether it will hire employees.
 - **Form:**  [IRS Form SS-4](https://www.irs.gov/pub/irs-pdf/fss4.pdf)
 - **Guidance:**  [IRS Pub 1635: Understanding Your EIN](https://www.irs.gov/pub/irs-pdf/p1635.pdf)
 
-**Filing Method:**  Mail, phone, fax, or apply online with the IRS
+**Filing Method:**  Mail, phone, fax, or [apply online with the IRS](https://www.irs.gov/businesses/small-businesses-self-employed/apply-for-an-employer-identification-number-ein-online)
 - **Fee:**  $0
 - **Turnaround:**  Immediately online
 
