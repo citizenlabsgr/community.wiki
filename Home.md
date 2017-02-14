@@ -1,4 +1,4 @@
-![Citizen Labs logo](https://github.com/citizenlabsgr/community/blob/master/images/CitizenLabs-wlogo_trans.png)
+[Citizen Labs logo](https://github.com/citizenlabsgr/community/blob/master/images/CitizenLabs-wlogo_trans.png)
 
 Welcome to the Citizen Lab Community wiki! This wiki will serve as a resource to the work contained in the Community Repo.
 
