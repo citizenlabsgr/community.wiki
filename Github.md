@@ -1,4 +1,4 @@
-You're using it, of course, right now! It's where Citizen Labs is able share code and documentation with others. It lets you and others work together on projects from anywhere.
+You're using it, of course, right now! It's where Citizen Labs is able share code and documentation with others. It also lets you and others work together on projects from anywhere.
 
 ## Getting Setup With Github
 
