@@ -3,8 +3,7 @@ You're using it, of course, right now! It's where Citizen Labs is able share cod
 ## Getting Setup With Github
 
 1. If you haven't made an account yet, [sign up for one using an email address.](https://github.com/pricing) Use the **Join GitHub for free** for now. 
-
-[Video:How to Create a GitHub Account](https://youtu.be/ezxRcdJ8glM?list=PLg7s6cbtAD17rhrz2BJWAPJMjR71B3IDx) |  [Questions/Help](https://help.github.com/articles/signing-up-for-a-new-github-account/)
+[Video: How to Create a GitHub Account](https://youtu.be/ezxRcdJ8glM?list=PLg7s6cbtAD17rhrz2BJWAPJMjR71B3IDx) |  [Questions/Help](https://help.github.com/articles/signing-up-for-a-new-github-account/)
 
 2. Join Citizen Labs on Github. Use Slack to ask Allen or Jace to be added.
 
