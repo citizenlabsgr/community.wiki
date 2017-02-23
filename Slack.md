@@ -1,4 +1,5 @@
 ![Citizen Labs](https://github.com/citizenlabsgr/community/blob/master/assets/slack.png)
+
 [Slack](https://slack.com/) is the common communication tool used by Citizen Labs.
 
 ## Get Slack
