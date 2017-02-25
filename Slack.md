@@ -5,6 +5,8 @@
 ## Get Slack
 If you want to have Slack on the go, you can download the mobile application on the Apple Store or on Google Play, depending on your phone type. It is recommended that instead of using Slack through the browser that you consider downloading the Slack App on the Mac App Store. That way, you'll be able to get notifications on your laptop directly. It makes keeping track of messages a lot easier and a lot more fluid so it doesn't interrupt your work flow.
 
+Now, join [Citizen Labs team on Slack.](http://slackin-citizenlabs.herokuapp.com/)
+
 ## Channel Surfing
 Citizen Labs has its own channel. Within that channel, there are a variety of groups. You'll want to join the following:
 
